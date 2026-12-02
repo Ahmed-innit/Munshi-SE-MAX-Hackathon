@@ -2,7 +2,7 @@
 
 > AI-Powered SE-MAX · CUI Tech Fest FA'26 · Team: <Team Commit-tea>
 
-## What it does
+## What it does:
 
 - **Roman Urdu & Voice AI Command Engine:** Retailers record sales or credit by speaking or typing naturally in Roman Urdu (e.g., *"Bhai Tariq ko 850 udhaar diya"*, *"2 Tapal Tea aur 5kg Cheeni cash sale"*). The natural language parser extracts entities, item quantities, prices, and khata accounts without manual form entry.
 - **Bi-Directional POS & Digital Parchi Generation:** Fast counter checkout supporting walk-in cash customers, regular ledger accounts, and split payments (partial cash + remaining udhaar). Generates instant digital receipts with print simulation.
